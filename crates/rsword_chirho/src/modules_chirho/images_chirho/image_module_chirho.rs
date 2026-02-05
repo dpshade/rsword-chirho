@@ -342,7 +342,7 @@ impl MapOverlayChirho {
                         .filter_map(|s_chirho| s_chirho.trim().parse().ok())
                         .collect();
 
-                    if nums_chirho.len() < 6 || !nums_chirho.len().is_multiple_of(2) {
+                    if nums_chirho.len() < 6 || nums_chirho.len() % 2 != 0 {
                         continue;
                     }
 
